@@ -9,6 +9,7 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -17,7 +18,6 @@ Instapaper
 Linktree
 Memrise
 ObservableHQ
-Odysee
 PCGamer
 Rarible
 Realmeye
@@ -28,7 +28,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
