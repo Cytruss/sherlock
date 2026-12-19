@@ -5,6 +5,7 @@ Apple Developer
 Apple Discussions
 Archive.org
 BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -15,11 +16,15 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -45,4 +50,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
